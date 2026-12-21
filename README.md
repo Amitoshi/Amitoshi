@@ -31,6 +31,7 @@ I've built and maintained **100+ websites**. Each one is my own work from the cl
 
 **Example code: WordPress plugins and tools**
 
+- **[Simple Property Listings](https://github.com/Amitoshi/simple-property-listings):** real-estate listings with a custom post type, taxonomies and fields, AJAX search filters with load more, gallery and map, an enquiry form and a REST API
 - **[SEO Fixer](https://github.com/Amitoshi/seo-fixer):** SEO health score, plain-English issues and one-click fixes with undo
 - **[Form Steps for Contact Form 7](https://github.com/Amitoshi/form-steps-for-contact-form-7):** confirm screen, multi-step pages and thank-you screen for CF7 (published on WordPress.org)
 - **[Floating Chat Buttons](https://github.com/Amitoshi/floating-chat-buttons):** WhatsApp, Call and other contact buttons with a private callback inbox
