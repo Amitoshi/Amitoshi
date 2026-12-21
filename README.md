@@ -16,10 +16,10 @@ I've built and maintained **100+ websites**. Each one is my own work from the cl
 
 **Example code: WooCommerce**
 
-- **[Product Options](https://github.com/Amitoshi/ajs-product-options):** extra product options (dropdown, radio, checkbox, text, number) that change the price
-- **[Product Filter](https://github.com/Amitoshi/ajs-product-filter):** AJAX filter by SKU (including variation SKUs), category, attributes, price and stock
-- **[Checkout Fields](https://github.com/Amitoshi/ajs-checkout-fields):** extra checkout fields and a delivery date picker with blocked days and holidays
-- **[Order Sync](https://github.com/Amitoshi/ajs-order-sync):** sends orders to a CRM / ERP reliably, with a queue, signed requests and retries
+- **[Product Options](https://github.com/Amitoshi/woocommerce-product-options):** extra product options (dropdown, radio, checkbox, text, number) that change the price
+- **[Product Filter](https://github.com/Amitoshi/woocommerce-product-filter):** AJAX filter by SKU (including variation SKUs), category, attributes, price and stock
+- **[Checkout Fields](https://github.com/Amitoshi/woocommerce-checkout-fields):** extra checkout fields and a delivery date picker with blocked days and holidays
+- **[Order Sync](https://github.com/Amitoshi/woocommerce-order-sync):** sends orders to a CRM / ERP reliably, with a queue, signed requests and retries
 
 **Example code: Shopify**
 
