@@ -31,6 +31,7 @@ I've built and maintained **100+ websites**. Each one is my own work from the cl
 
 **Example code: WordPress plugins and tools**
 
+- **[Business Blocks](https://github.com/Amitoshi/business-blocks):** Gutenberg blocks (FAQ with FAQ schema, pricing table, testimonials grid/slider) built with block.json, React and PHP rendering
 - **[Service Jobs API](https://github.com/Amitoshi/service-jobs-api):** REST API for a field-service mobile app (AC repair, plumbing): custom table, WP_REST_Controller, Application Password login, roles, workflow rules, rate limiting, WP-CLI and Postman tests
 - **[Simple Property Listings](https://github.com/Amitoshi/simple-property-listings):** real-estate listings with a custom post type, taxonomies and fields, AJAX search filters with load more, gallery and map, an enquiry form and a REST API
 - **[SEO Fixer](https://github.com/Amitoshi/seo-fixer):** SEO health score, plain-English issues and one-click fixes with undo
