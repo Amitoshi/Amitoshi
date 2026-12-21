@@ -14,6 +14,10 @@ I've built and maintained **100+ websites**. Each one is my own work from the cl
 - **Front end:** HTML5, CSS3, JavaScript, jQuery, Bootstrap; Elementor, Divi, WPBakery, Beaver Builder
 - **Server side:** MySQL, cPanel, WP Engine, Cloudflare, SMTP and SPF / DKIM / DMARC, staging, migrations, backups, Git
 
+**Example code: WordPress theme**
+
+- **[Business Starter theme](https://github.com/Amitoshi/wp-business-theme):** a classic theme built from scratch with Bootstrap 5: Customizer options, custom menu walker with dropdowns, front page sections, blog templates and WooCommerce support
+
 **Example code: WooCommerce**
 
 - **[Product Options](https://github.com/Amitoshi/woocommerce-product-options):** extra product options (dropdown, radio, checkbox, text, number) that change the price
