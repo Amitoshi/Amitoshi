@@ -1,24 +1,37 @@
-### Hi, I'm Amit 👋
+### Hi, I'm Amit
 
-I'm a PHP and WordPress developer in Kolkata, working at **Bantech Solutions** since 2022. Most of my day goes into client sites for US and UK agencies: custom themes, plugins, WooCommerce features, fixes, migrations and the odd 2 a.m. "site is down" email.
+I'm a PHP and WordPress developer in Kolkata with **4+ years at Bantech Solutions**, building complete websites for US and UK agencies and their clients: law firms, healthcare, retail, transport and nonprofits.
 
-Before this I was a quality engineer in manufacturing for 3 years. I still work the same way: reproduce the problem, find the real cause, fix it, write down what happened.
+I've built and maintained **100+ websites**. Each one is my own work from the client's content to delivery: WordPress set-up, theme or custom theme, plugins, custom code, testing and go-live. I can take a large project from backend to frontend on my own.
+
+**Most of my code is private client work.** Custom themes, 100+ custom plugins and plugin changes, WooCommerce features and integrations live in client projects I'm not allowed to share. The repos below are examples I built myself so you can see how I write code. Client sites I can show are on my portfolio: **[amitjyotishaw.com](https://amitjyotishaw.com)**.
 
 **What I work with**
 
-- **PHP & WordPress:** custom themes and child themes, plugins, hooks, custom post types, ACF, Gutenberg blocks, REST API, AJAX, WP-CLI
-- **WooCommerce:** custom pricing, product options, checkout fields, shipping rules, order emails
-- **Front end:** JavaScript, jQuery, HTML, CSS, Elementor / Divi / WPBakery when the project needs it
-- **Server side:** MySQL, cPanel, Cloudflare, SMTP and SPF / DKIM / DMARC, staging and migration**Things I've built (code in the pinned repos)**
+- **PHP & WordPress:** custom themes and child themes, custom plugins, hooks and filters, custom post types, ACF, Gutenberg blocks, REST API, AJAX, WP-CLI
+- **WooCommerce:** custom pricing and product options, checkout fields, shipping rules, payment gateways, order emails, integrations
+- **Shopify:** theme setup, product pages, payments, headless storefronts (Storefront API)
+- **Front end:** HTML5, CSS3, JavaScript, jQuery, Bootstrap; Elementor, Divi, WPBakery, Beaver Builder
+- **Server side:** MySQL, cPanel, WP Engine, Cloudflare, SMTP and SPF / DKIM / DMARC, staging, migrations, backups, Git
 
-- **[Personal Outreach](https://github.com/Amitoshi/personal-outreach):** my largest plugin, for outreach and follow-ups from WordPress. It has a job queue, IMAP reply tracking, a REST API, WP-CLI and a React/TypeScript admin.
-- **[SEO Fixer](https://github.com/Amitoshi/seo-fixer):** a WordPress SEO plugin with a health score, plain-English issues and one-click fixes with undo
-- **[Form Steps for Contact Form 7](https://github.com/Amitoshi/form-steps-for-contact-form-7):** a confirm screen, multi-step pages and a thank-you screen for CF7 (in review on WordPress.org)
+**Example code: WooCommerce**
+
+- **[Product Options](https://github.com/Amitoshi/ajs-product-options):** extra product options (dropdown, radio, checkbox, text, number) that change the price
+- **[Product Filter](https://github.com/Amitoshi/ajs-product-filter):** AJAX filter by SKU (including variation SKUs), category, attributes, price and stock
+- **[Checkout Fields](https://github.com/Amitoshi/ajs-checkout-fields):** extra checkout fields and a delivery date picker with blocked days and holidays
+- **[Order Sync](https://github.com/Amitoshi/ajs-order-sync):** sends orders to a CRM / ERP reliably, with a queue, signed requests and retries
+
+**Example code: Shopify**
+
+- **[Brew Haven](https://github.com/Amitoshi/brew-haven-headless):** a headless Shopify store with product pages, variant picker and cart. Live demo: [amitjyotishaw.com/demos/brew-haven](https://amitjyotishaw.com/demos/brew-haven/)
+
+**Example code: WordPress plugins and tools**
+
+- **[SEO Fixer](https://github.com/Amitoshi/seo-fixer):** SEO health score, plain-English issues and one-click fixes with undo
+- **[Form Steps for Contact Form 7](https://github.com/Amitoshi/form-steps-for-contact-form-7):** confirm screen, multi-step pages and thank-you screen for CF7 (published on WordPress.org)
 - **[Floating Chat Buttons](https://github.com/Amitoshi/floating-chat-buttons):** WhatsApp, Call and other contact buttons with a private callback inbox
+- **[Personal Outreach](https://github.com/Amitoshi/personal-outreach):** outreach and follow-ups from WordPress, with a job queue, REST API and WP-CLI
 - **[Outreach Tracker](https://github.com/Amitoshi/outreach-tracker):** a small CRM in WP admin (custom table + REST API)
-- **[WP Plugin Detector](https://github.com/Amitoshi/wp-plugin-detector):** a Chrome extension that lists the plugins a WordPress page loads
-- **[AI / ML practice](https://github.com/Amitoshi/ai-ml-practice):** 40 beginner notebooks covering CNNs, LSTMs, a small Transformer, GPT-2 fine-tuning, a RAG chatbot, Whisper and more
+- **[WP Plugin Detector](https://github.com/Amitoshi/wp-plugin-detector):** Chrome extension that lists the plugins a WordPress page loads
 
-On the sites I built over the last year, about 80% of the plugins are custom ones I wrote; the rest are standard SEO and backup plugins. Medium and advanced AI projects are coming next.
-
-s
+Open to full-time WordPress / PHP / WooCommerce roles · [amitshaw9818@gmail.com](mailto:amitshaw9818@gmail.com) · [LinkedIn](https://www.linkedin.com/in/amit-shaw-938aa3124)
