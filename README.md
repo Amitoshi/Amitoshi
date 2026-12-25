@@ -2,9 +2,9 @@
 
 I'm a PHP and WordPress developer in Kolkata with **4+ years at Bantech Solutions**, building complete websites for US and UK agencies and their clients: law firms, healthcare, retail, transport and nonprofits.
 
-I've worked on **200+ websites**: complete builds, team projects, fixes and maintenance, with 5 to 8 projects at the same time. I build complete websites myself, from setup to launch: WordPress set-up, theme or custom theme, plugins, custom code, testing and go-live. On bigger projects, I assign repeated inner pages to my team.
+I've worked on **400+ websites**: complete builds, fixes and maintenance, with 5 to 8 projects at the same time. I build complete websites myself, from setup to launch: WordPress set-up, theme or custom theme, plugins, custom code, testing and go-live.
 
-**Most of my code is private client work.** 30+ custom themes, 50+ custom plugins, WooCommerce features and integrations live in client projects I'm not allowed to share. The repos below are examples I built myself so you can see how I write code. Client sites I can show are on my portfolio: **[amitjyotishaw.com](https://amitjyotishaw.com)**.
+**Most of my code is private client work.** 200+ custom plugins (from small site-specific ones to large ones), 100+ custom themes, WooCommerce features and integrations live in client projects I'm not allowed to share. The repos below are examples I built myself so you can see how I write code. Client sites I can show are on my portfolio: **[amitjyotishaw.com](https://amitjyotishaw.com)**.
 
 **What I work with**
 
